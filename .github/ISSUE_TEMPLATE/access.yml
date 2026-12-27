@@ -1,0 +1,19 @@
+name: Ask for access to the alpha
+description: Tell us who you are. If you get in, GitHub sends you an invitation.
+title: "Access: "
+labels: ["access"]
+body:
+  - type: markdown
+    attributes:
+      value: "Everyone can read this page, so don't write your email address or full name."
+  - type: input
+    id: discord
+    attributes: { label: Your Discord name, description: "Only if you want us to find you there.", placeholder: rivet }
+  - type: textarea
+    id: why
+    attributes: { label: Who are you, and what would you like to do in CivilMC?, placeholder: "I want to run a bakery on a cold island and argue about prices." }
+    validations: { required: true }
+  - type: dropdown
+    id: friends
+    attributes: { label: Would you play alone or with friends?, options: [With friends, Looking for people, Just looking around] }
+    validations: { required: true }
